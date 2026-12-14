@@ -1,0 +1,268 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #faf9f6;
+  --bg-surface: #f3f1ec;
+  --bg-surface-hover: #eae7df;
+  --text-ink: #161614;
+  --text-muted: #57564f;
+  --text-subtle: #828076;
+  --border-hairline: #e2dfd7;
+  --accent: #b84a2e;
+  --accent-soft: rgba(184, 74, 46, 0.1);
+}
+
+.dark {
+  --bg-canvas: #0f0f0e;
+  --bg-surface: #171715;
+  --bg-surface-hover: #21211e;
+  --text-ink: #f2f0ea;
+  --text-muted: #a6a39a;
+  --text-subtle: #737168;
+  --border-hairline: #282724;
+  --accent: #e07a5f;
+  --accent-soft: rgba(224, 122, 95, 0.14);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-canvas);
+    color: var(--text-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-ink);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  ::selection {
+    background-color: var(--accent-soft);
+    color: var(--text-ink);
+  }
+}
+
+/* Subtle architectural blueprint dot-matrix background */
+.bg-dot-grid {
+  background-image: radial-gradient(
+    circle,
+    var(--border-hairline) 1px,
+    transparent 1px
+  );
+  background-size: 24px 24px;
+}
+
+/* Editorial entrance, ambient & modal animations */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modalRise {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes statusPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  50% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
+@keyframes marqueeScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes floatGentle {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes floatOrb {
+  0%,
+  100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  50% {
+    transform: translate(36px, 28px) scale(1.08);
+  }
+}
+
+@keyframes floatOrbReverse {
+  0%,
+  100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  50% {
+    transform: translate(-36px, -24px) scale(1.1);
+  }
+}
+
+@keyframes shimmerSweep {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-fade-up-delay-1 {
+  animation: fadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) 90ms both;
+}
+
+.animate-fade-up-delay-2 {
+  animation: fadeUp 0.65s cubic-bezier(0.16, 1, 0.3, 1) 180ms both;
+}
+
+.animate-fade-up-delay-3 {
+  animation: fadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) 240ms both;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.25s ease-out both;
+}
+
+.animate-modal-rise {
+  animation: modalRise 0.32s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-status-ring {
+  animation: statusPulse 2.4s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+.marquee-track {
+  animation: marqueeScroll 30s linear infinite;
+}
+
+.animate-float-gentle {
+  animation: floatGentle 6s ease-in-out infinite;
+}
+
+.animate-float-orb {
+  animation: floatOrb 18s ease-in-out infinite;
+}
+
+.animate-float-orb-reverse {
+  animation: floatOrbReverse 22s ease-in-out infinite;
+}
+
+.btn-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shimmer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 45%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.22),
+    transparent
+  );
+  transform: translateX(-120%) skewX(-18deg);
+}
+
+.btn-shimmer:hover::after {
+  animation: shimmerSweep 0.75s ease-out;
+}
+
+/* Editorial animated link underline */
+.nav-link-underline {
+  position: relative;
+}
+
+.nav-link-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  height: 1px;
+  width: 100%;
+  background-color: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.nav-link-underline:hover::after,
+.nav-link-underline:focus-visible::after,
+.nav-link-active::after {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-fade-up,
+  .animate-fade-up-delay-1,
+  .animate-fade-up-delay-2,
+  .animate-fade-up-delay-3,
+  .animate-fade-in,
+  .animate-modal-rise,
+  .animate-status-ring,
+  .marquee-track,
+  .animate-float-gentle,
+  .animate-float-orb,
+  .animate-float-orb-reverse {
+    animation: none;
+  }
+  .btn-shimmer:hover::after {
+    animation: none;
+  }
+  .nav-link-underline::after {
+    transition: none;
+  }
+}
