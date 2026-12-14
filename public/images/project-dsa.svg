@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="dsaBg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161614"/>
+      <stop offset="100%" stop-color="#221E1B"/>
+    </linearGradient>
+    <radialGradient id="dsaGlow" cx="65%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#E07A5F" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#161614" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#dsaBg)"/>
+  <rect width="800" height="450" fill="url(#dsaGlow)"/>
+
+  <!-- Binary Tree Graph -->
+  <g stroke="#F2F0EA" stroke-opacity="0.25" stroke-width="1.5">
+    <line x1="480" y1="100" x2="380" y2="175"/>
+    <line x1="480" y1="100" x2="580" y2="175"/>
+    <line x1="380" y1="175" x2="325" y2="255"/>
+    <line x1="380" y1="175" x2="435" y2="255"/>
+    <line x1="580" y1="175" x2="525" y2="255"/>
+    <line x1="580" y1="175" x2="635" y2="255"/>
+  </g>
+  <g>
+    <circle cx="480" cy="100" r="22" fill="#E07A5F"/>
+    <text x="480" y="105" text-anchor="middle" fill="#161614" font-family="monospace" font-size="13" font-weight="bold">53</text>
+    <circle cx="380" cy="175" r="18" fill="#282623" stroke="#E07A5F" stroke-width="1.5"/>
+    <circle cx="580" cy="175" r="18" fill="#282623" stroke="#F2F0EA" stroke-opacity="0.4" stroke-width="1.5"/>
+    <circle cx="325" cy="255" r="15" fill="#282623" stroke="#F2F0EA" stroke-opacity="0.3" stroke-width="1.5"/>
+    <circle cx="435" cy="255" r="15" fill="#E07A5F" fill-opacity="0.25" stroke="#E07A5F" stroke-width="1.5"/>
+    <circle cx="525" cy="255" r="15" fill="#282623" stroke="#F2F0EA" stroke-opacity="0.3" stroke-width="1.5"/>
+    <circle cx="635" cy="255" r="15" fill="#282623" stroke="#F2F0EA" stroke-opacity="0.3" stroke-width="1.5"/>
+  </g>
+
+  <!-- Sorted Complexity Bars -->
+  <g transform="translate(64 115)">
+    <rect x="0" y="140" width="24" height="80" rx="4" fill="#F2F0EA" fill-opacity="0.16"/>
+    <rect x="34" y="105" width="24" height="115" rx="4" fill="#F2F0EA" fill-opacity="0.24"/>
+    <rect x="68" y="65" width="24" height="155" rx="4" fill="#E07A5F" fill-opacity="0.72"/>
+    <rect x="102" y="30" width="24" height="190" rx="4" fill="#E07A5F"/>
+    <rect x="136" y="85" width="24" height="135" rx="4" fill="#F2F0EA" fill-opacity="0.2"/>
+    <text x="0" y="250" fill="#A6A39A" font-family="monospace" font-size="12">O(n log n) · JAVA DSA</text>
+  </g>
+
+  <text x="64" y="54" fill="#E07A5F" font-family="monospace" font-size="12" letter-spacing="2">01 / ALGORITHMS</text>
+  <text x="585" y="388" fill="#A6A39A" font-family="monospace" font-size="11">187 COMMITS · MAIN</text>
+</svg>

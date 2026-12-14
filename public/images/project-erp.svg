@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="erpBg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#151513"/>
+      <stop offset="100%" stop-color="#211D1A"/>
+    </linearGradient>
+    <radialGradient id="erpGlow" cx="75%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#E07A5F" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#151513" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#erpBg)"/>
+  <rect width="800" height="450" fill="url(#erpGlow)"/>
+
+  <!-- Timetable Matrix Card -->
+  <rect x="70" y="88" width="660" height="285" rx="14" fill="#121210" stroke="#F2F0EA" stroke-opacity="0.16" stroke-width="1.5"/>
+  <line x1="70" y1="132" x2="730" y2="132" stroke="#F2F0EA" stroke-opacity="0.12"/>
+
+  <!-- Top Bar inside ERP -->
+  <text x="96" y="115" fill="#FAF9F6" font-family="serif" font-size="18">ChronoCIT · Master Timetable ERP</text>
+  <rect x="530" y="99" width="176" height="22" rx="11" fill="#E07A5F" fill-opacity="0.18" stroke="#E07A5F" stroke-opacity="0.6"/>
+  <text x="618" y="114" text-anchor="middle" fill="#E07A5F" font-family="monospace" font-size="10" font-weight="bold">TOP 13 · IIT BHUBANESWAR</text>
+
+  <!-- Schedule Blocks (5-column Mon-Fri grid) -->
+  <g font-family="monospace" font-size="10">
+    <!-- Row 1 -->
+    <rect x="96" y="154" width="114" height="44" rx="6" fill="#232B24" stroke="#4ADE80" stroke-opacity="0.45"/>
+    <text x="108" y="174" fill="#86EFAC">CR-101 · 09:00</text>
+    <text x="108" y="189" fill="#A6A39A">CONFIRMED</text>
+
+    <rect x="220" y="154" width="114" height="44" rx="6" fill="#1E1D1A" stroke="#F2F0EA" stroke-opacity="0.15"/>
+    <text x="232" y="174" fill="#F2F0EA">LAB-2 · 10:00</text>
+    <text x="232" y="189" fill="#A6A39A">SCHEDULED</text>
+
+    <rect x="344" y="154" width="114" height="44" rx="6" fill="#232B24" stroke="#4ADE80" stroke-opacity="0.45"/>
+    <text x="356" y="174" fill="#86EFAC">AUDI · SPECTRA</text>
+    <text x="356" y="189" fill="#A6A39A">APPROVED</text>
+
+    <rect x="468" y="154" width="114" height="44" rx="6" fill="#2B1E1C" stroke="#E07A5F" stroke-opacity="0.7"/>
+    <text x="480" y="174" fill="#E07A5F">CR-102 → REROUTE</text>
+    <text x="480" y="189" fill="#F2F0EA">0 TIME SHIFT</text>
+
+    <rect x="592" y="154" width="114" height="44" rx="6" fill="#232B24" stroke="#4ADE80" stroke-opacity="0.45"/>
+    <text x="604" y="174" fill="#86EFAC">SEM-1 · 11:00</text>
+    <text x="604" y="189" fill="#A6A39A">CONFIRMED</text>
+
+    <!-- Row 2 -->
+    <rect x="96" y="212" width="238" height="58" rx="8" fill="#1A1917" stroke="#F2F0EA" stroke-opacity="0.12"/>
+    <text x="112" y="236" fill="#E07A5F">AI VENUE CONCIERGE</text>
+    <text x="112" y="254" fill="#A6A39A">English + Hinglish NLP Parser</text>
+
+    <rect x="344" y="212" width="362" height="58" rx="8" fill="#E07A5F" fill-opacity="0.12" stroke="#E07A5F" stroke-opacity="0.4"/>
+    <text x="362" y="236" fill="#FAF9F6">189 SESSIONS · 27 VENUES · 40 FACULTY</text>
+    <text x="362" y="254" fill="#E07A5F">0 HARD VIOLATIONS · 63.0 / 64 SCORE</text>
+  </g>
+
+  <!-- Bottom Metrics Bar -->
+  <text x="96" y="328" fill="#F2F0EA" font-family="monospace" font-size="11">PYTHON SERVERLESS · NEON POSTGRESQL · HTML/JS</text>
+  <text x="615" y="328" fill="#86EFAC" font-family="monospace" font-size="11">LIVE ON VERCEL</text>
+
+  <text x="70" y="54" fill="#E07A5F" font-family="monospace" font-size="12" letter-spacing="2">01 / TEAM NEXONS · IIT BHUBANESWAR · TOP 13</text>
+</svg>

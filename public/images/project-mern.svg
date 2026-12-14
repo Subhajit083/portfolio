@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="mernBg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171715"/>
+      <stop offset="100%" stop-color="#201E1B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#mernBg)"/>
+
+  <!-- 4-Node Stack Architecture -->
+  <g stroke="#E07A5F" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="4 4">
+    <line x1="210" y1="225" x2="340" y2="225"/>
+    <line x1="340" y1="225" x2="470" y2="225"/>
+    <line x1="470" y1="225" x2="600" y2="225"/>
+  </g>
+
+  <g>
+    <rect x="115" y="175" width="110" height="100" rx="14" fill="#21201D" stroke="#F2F0EA" stroke-opacity="0.18"/>
+    <text x="170" y="220" text-anchor="middle" fill="#E07A5F" font-family="monospace" font-size="20" font-weight="bold">M</text>
+    <text x="170" y="246" text-anchor="middle" fill="#A6A39A" font-family="monospace" font-size="11">MongoDB</text>
+
+    <rect x="275" y="175" width="110" height="100" rx="14" fill="#21201D" stroke="#F2F0EA" stroke-opacity="0.18"/>
+    <text x="330" y="220" text-anchor="middle" fill="#F2F0EA" font-family="monospace" font-size="20" font-weight="bold">E</text>
+    <text x="330" y="246" text-anchor="middle" fill="#A6A39A" font-family="monospace" font-size="11">Express</text>
+
+    <rect x="435" y="175" width="110" height="100" rx="14" fill="#E07A5F" fill-opacity="0.16" stroke="#E07A5F" stroke-opacity="0.55"/>
+    <text x="490" y="220" text-anchor="middle" fill="#E07A5F" font-family="monospace" font-size="20" font-weight="bold">R</text>
+    <text x="490" y="246" text-anchor="middle" fill="#F2F0EA" font-family="monospace" font-size="11">React</text>
+
+    <rect x="595" y="175" width="110" height="100" rx="14" fill="#21201D" stroke="#F2F0EA" stroke-opacity="0.18"/>
+    <text x="650" y="220" text-anchor="middle" fill="#F2F0EA" font-family="monospace" font-size="20" font-weight="bold">N</text>
+    <text x="650" y="246" text-anchor="middle" fill="#A6A39A" font-family="monospace" font-size="11">Node.js</text>
+  </g>
+
+  <text x="115" y="64" fill="#E07A5F" font-family="monospace" font-size="12" letter-spacing="2">04 / FULL-STACK ROADMAP</text>
+  <text x="115" y="378" fill="#A6A39A" font-family="monospace" font-size="11">HTML5 FORMS · SEMANTIC UI · MERN ARCHITECTURE</text>
+</svg>
